@@ -108,12 +108,12 @@
   }
 
   function init(){
+    /* Метрика (включая Вебвизор) грузится сразу при загрузке страницы.
+       Cookie-баннер остаётся информационным: «Принять» скрывает его и
+       запоминает согласие, но аналитика уже работает. */
+    loadYandexMetrika();
     var consent=readConsent();
-    if(consent){
-      if(consent.analytics){
-        loadYandexMetrika();
-      }
-    }else{
+    if(!consent){
       showBanner();
     }
     bindSettingsTriggers();
