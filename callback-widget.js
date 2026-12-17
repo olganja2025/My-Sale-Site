@@ -177,7 +177,7 @@
           '<label class="cbw-check"><input type="checkbox" name="consent_personal" aria-describedby="cbwConsentError"><span>Даю <a href="'+HREF_PERSONAL+'" target="_blank" rel="noopener noreferrer">Согласие на обработку персональных данных</a> и ознакомлен(а) с <a href="'+HREF_PRIVACY+'" target="_blank" rel="noopener noreferrer">Политикой в отношении обработки персональных данных</a></span></label>'+
           '<p class="cbw-error cbw-error-check" id="cbwConsentError" role="alert" hidden></p>'+
           '<label class="cbw-check"><input type="checkbox" name="consent_ads"><span>Даю <a href="'+HREF_ADS+'" target="_blank" rel="noopener noreferrer">Согласие на получение рекламных и информационных сообщений</a></span></label>'+
-          '<div class="cbw-trap" aria-hidden="true"><label>Компания<input type="text" name="company" tabindex="-1" autocomplete="off"></label></div>'+
+          '<div class="cbw-trap" aria-hidden="true"><input type="text" name="anisen_extra_field" tabindex="-1" autocomplete="off"></div>'+
           '<button type="submit" class="cbw-submit">Заказать звонок</button>'+
         '</form>'+
         '<div class="cbw-success" hidden>'+
@@ -199,7 +199,7 @@
     alertBox=overlay.querySelector('.cbw-alert');
     submitBtn=overlay.querySelector('.cbw-submit');
     successBox=overlay.querySelector('.cbw-success');
-    trapInput=form.elements.company;
+    trapInput=form.querySelector('.cbw-trap input');
 
     bind();
   }
